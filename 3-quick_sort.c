@@ -50,8 +50,8 @@ static int lomuto(int *array, size_t size, int lo, int hi)
 		}
 		j++;
 	}
-	/* put the pivot just after the smaller zone, in its final spot */
-	if (i + 1 != hi)
+	/* compare the values, so equal values are never swapped or printed */
+	if (array[i + 1] != array[hi])
 	{
 		swap_ints(&array[i + 1], &array[hi]);
 		print_array(array, size);

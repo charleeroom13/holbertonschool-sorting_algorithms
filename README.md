@@ -22,4 +22,4 @@
 | 3 | Quick sort | 3-quick_sort.c | sorts array of integers in ascending order using quick sort. |
 | 3 | Quick sort | 3-O | big O notations of time complexity of quick sort: O(nlog(n)) O(nlog(n)) O(n^2) |
 
-**Order note for the big O notations of time complexity:** best, average, worst.
+**Case order for the big O notations of time complexity:** best, average, worst.

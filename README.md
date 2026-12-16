@@ -19,4 +19,7 @@
 | 1 | Insertion sort | 1-O | big O notations of time complexity of insertion sort: O(n) O(n^2) O(n^2) |
 | 2 | Selection sort | 2-selection_sort.c | sorts array of integers in ascending order using selection sort. |
 | 2 | Selection sort | 2-O | big O notations of time complexity of selection sort: O(n^2) O(n^2) O(n^2) |
-| 3 | Quick sort | | |
+| 3 | Quick sort | 3-quick_sort.c | sorts array of integers in ascending order using quick sort. |
+| 3 | Quick sort | 3-O | big O notations of time complexity of quick sort: O(nlog(n)) O(nlog(n)) O(n^2) |
+
+**Order note for the big O notations of time complexity:** best, average, worst.

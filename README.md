@@ -14,8 +14,8 @@
 | Task | Algorithm | File | Description |
 | ---- | --------- | ---- | ----------- |
 | 0 | Bubble sort | 0-bubble_sort.c | sorts array of integers in ascending order using bubble sort. |
-| 0 | Bubble sort | 0-O | big O notations of time complexity of bubble sort. |
+| 0 | Bubble sort | 0-O | big O notations of time complexity of bubble sort: O(n) O(n^2) |
 | 1 | Insertion sort | 1-insertion_sort_list.c | sorts doubly linked list of integers in ascending order using insertion sort. |
-| 1 | Insertion sort | 1-O | big O notations of time complexity of insertion sort. |
+| 1 | Insertion sort | 1-O | big O notations of time complexity of insertion sort: O(n) O(n^2) |
 | 2 | Selection sort | | |
 | 3 | Quick sort | | |

@@ -1,1 +1,20 @@
-# holbertonschool-sorting_algorithms
+# C - Sorting algorithms & Big O
+
+## Algorithms
+
+| Algorithm | What it means |
+| --------- | ------------- |
+| Bubble sort | swaps neighbours that are out of order, so the biggest value bubbles to the end each pass. |
+| Insertion sort | takes each item and slides it left into its place in the sorted front part. |
+| Selection sort | finds the smallest item in the unsorted part and swaps it to the front each round. |
+| Quick sort | picks a pivot, puts smaller items left and bigger items right, then sorts each side the same way. |
+
+## Tasks
+
+| Task | Algorithm | File | Description |
+| ---- | --------- | ---- | ----------- |
+| 0 | Bubble sort | 0-bubble_sort.c | sorts array of integers in ascending order using bubble sort. |
+| 0 | Bubble sort | 0-O | big O notations of time complexity of bubble sort. |
+| 1 | Insertion sort | | |
+| 2 | Selection sort | | |
+| 3 | Quick sort | | |
